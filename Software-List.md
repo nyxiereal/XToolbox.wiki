@@ -27,12 +27,8 @@ Welcome to the Windows-Toolkit Software List!
 [here](https://privacy.sexy/)|Date And Time Telemetry Purger|Custom generated program that stops date and time telemetry
 [here](https://github.com/Teraskull/PyDebloatX)|PyDebloatX|Program used to uninstall useless apps
 [here](https://github.com/hellzerg/optimizer)|Optimizer|Utility used to restore privacy
-[here]()||
-[here]()||
-[here]()||
-[here]()||
-[here]()||
-[here]()||
-[here]()||
-[here]()||
-[here]()||
+[here](https://github.com/ArtanisInc/Post-Tweaks)|Post Tweaks|Post-installation batch script for Window
+[here](https://github.com/gordonbay/Windows-On-Reins)|wor|Powershell script to harden, debloat, optimize, enhance privacy, avoid fingerprinting and improve performance on Windows 10 and 11
+[here](https://glarysoft.com/)|Glary Utlilties|All-in-one utility for cleaning and optimizing pc's
+[here](https://github.com/ChrisTitusTech/win10script)|cttdbl|Ultimate Windows 10 Script from a creation from multiple debloat scripts and gists from github
+[here](https://www.aida64.com/)|AIDA64|AIDA64 is a system information, diagnostics and benchmarking solution for Windows PC
