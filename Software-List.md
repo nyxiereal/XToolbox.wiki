@@ -1,25 +1,25 @@
 Welcome to the Windows-Toolkit Software List!
 
-| Program | Description |
-| --- | --- |
-ADSSPY|Finds hidden streams (NTFS alternate data streams)
-AdwCleaner|Malware and PUP remover
-ESET Online Scanner|Malware and PUP remover
-Autoruns|Displays everything that launches when the system boots
-BlueScreenView|Reads the blue screen crash dumps and displays why the system is blue screening
-ComboFix|"Scorched-earth" malware remover. Only use if you know what you're doing
-Junkware Removal Tool|Freeware junk removal tool from one of the Malwarebytes employees
-Net Adapter Repair|Repairs the system network connection if it's bjorked
-Remote Support Reboot Config|Configures auto-login on the system. For using Tron remotely in case the system reboots
-Safe Mode Boot Selector|Toggles between regular boot and safe mode. Use if the system is stuck in a safe mode boot mode
-ServicesRepair|Attempts to repair some core Windows services
-Tron Reset Tool|Clean up all TronScript-related stuff from the registry.Sometimes if Tron dies in the middle of a run it can leave stuff laying around
-ConfigureDefender|Configure Windows Defender for better security
-O&O ShutUp10++|Disable Windows telemetry and tracking
-Debloater.ps1|Sycnex's Windows debloater
-QuickBooster|Install better Nvidia/AMD drivers, fix programs, and tweak Windows
-procexp|Process explorer
-MyDefrag|Very good defragmentation program
-WinaeroTweaker|Tweak Windows
-Process Hacker|Better Process Explorer
-CPU-Z|Display information about the Hardware
+| Website | Program | Description |
+| --- | --- | --- |
+[here](https://www.bleepingcomputer.com/download/ads-spy/)|ADSSPY|Finds hidden streams (NTFS alternate data streams)
+[here](https://www.malwarebytes.com/adwcleaner)|AdwCleaner|Malware and PUP remover
+[here](https://www.eset.com/us/home/online-scanner/)|ESET Online Scanner|Malware and PUP remover
+[here](https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns)|Autoruns|Displays everything that launches when the system boots
+[here](https://www.bleepingcomputer.com/download/bluescreenview/)|BlueScreenView|Reads the blue screen crash dumps and displays why the system is blue screening
+[here](https://combofix.org/)|ComboFix|"Scorched-earth" malware remover. Only use if you know what you're doing
+[here](https://www.malwarebytes.com/junkwareremovaltool)|Junkware Removal Tool|Freeware junk removal tool from one of the Malwarebytes employees
+[here](https://www.bleepingcomputer.com/download/netadapter-repair-all-in-one/)|Net Adapter Repair|Repairs the system network connection if it's bjorked
+[here]()|Remote Support Reboot Config|Configures auto-login on the system. For using Tron remotely in case the system reboots
+[here]()|Safe Mode Boot Selector|Toggles between regular boot and safe mode. Use if the system is stuck in a safe mode boot mode
+[here]()|ServicesRepair|Attempts to repair some core Windows services
+[here]()|Tron Reset Tool|Clean up all TronScript-related stuff from the registry. Sometimes if Tron dies in the middle of a run it can leave stuff laying around
+[here](https://github.com/AndyFul/ConfigureDefender)|ConfigureDefender|Configure Windows Defender for better security
+[here](https://www.oo-software.com/en/shutup10)|O&O ShutUp10++|Disable Windows telemetry and tracking
+[here](https://github.com/Sycnex/Windows10Debloater)|Debloater.ps1|Sycnex's Windows debloater
+[here](https://github.com/SanGraphic/QuickBoost)|QuickBooster|Install better Nvidia/AMD drivers, fix programs, and tweak Windows
+[here](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer)|procexp|Process explorer
+[here](https://archive.org/details/my-defrag-power-gui)|MyDefrag|Very good defragmentation program
+[here](https://winaerotweaker.com/)|WinaeroTweaker|Tweak Windows
+[here](https://processhacker.sourceforge.io/)|Process Hacker|Better Process Explorer
+[here](https://www.cpuid.com/softwares/cpu-z.html)|CPU-Z|Display information about the Hardware
