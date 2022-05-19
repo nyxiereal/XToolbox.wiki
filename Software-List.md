@@ -10,10 +10,10 @@ Welcome to the Windows-Toolkit Software List!
 [here](https://combofix.org/)|ComboFix|"Scorched-earth" malware remover. Only use if you know what you're doing
 [here](https://www.malwarebytes.com/junkwareremovaltool)|Junkware Removal Tool|Freeware junk removal tool from one of the Malwarebytes employees
 [here](https://www.bleepingcomputer.com/download/netadapter-repair-all-in-one/)|Net Adapter Repair|Repairs the system network connection if it's bjorked
-[here]()|Remote Support Reboot Config|Configures auto-login on the system. For using Tron remotely in case the system reboots
-[here]()|Safe Mode Boot Selector|Toggles between regular boot and safe mode. Use if the system is stuck in a safe mode boot mode
-[here]()|ServicesRepair|Attempts to repair some core Windows services
-[here]()|Tron Reset Tool|Clean up all TronScript-related stuff from the registry. Sometimes if Tron dies in the middle of a run it can leave stuff laying around
+[here](https://drive.google.com/file/d/1tVYNwcIEsNhDJXJWLAzrr6LzuRlEJ1Dw/view?usp=sharing)|Remote Support Reboot Config|Configures auto-login on the system. For using Tron remotely in case the system reboots
+[here](https://drive.google.com/file/d/1NWzyqBxD50DnZvgAetuCFCxjMKwMj23g/view?usp=sharing)|Safe Mode Boot Selector|Toggles between regular boot and safe mode. Use if the system is stuck in a safe mode boot mode
+[here](https://drive.google.com/file/d/1BEWeEM4QyFrjTokDQO1KMjjrOiQJJA9x/view?usp=sharing)|ServicesRepair|Attempts to repair some core Windows services
+[here](https://drive.google.com/file/d/165otPIaGn0WU52aLofQZpQBCb5GmfD5I/view?usp=sharing)|Tron Reset Tool|Clean up all TronScript-related stuff from the registry. Sometimes if Tron dies in the middle of a run it can leave stuff laying around
 [here](https://github.com/AndyFul/ConfigureDefender)|ConfigureDefender|Configure Windows Defender for better security
 [here](https://www.oo-software.com/en/shutup10)|O&O ShutUp10++|Disable Windows telemetry and tracking
 [here](https://github.com/Sycnex/Windows10Debloater)|Debloater.ps1|Sycnex's Windows debloater
@@ -23,3 +23,16 @@ Welcome to the Windows-Toolkit Software List!
 [here](https://winaerotweaker.com/)|WinaeroTweaker|Tweak Windows
 [here](https://processhacker.sourceforge.io/)|Process Hacker|Better Process Explorer
 [here](https://www.cpuid.com/softwares/cpu-z.html)|CPU-Z|Display information about the Hardware
+[here](https://www.bleepingcomputer.com/download/rkill/)|Solitare aka. Rkill|Program that attempts to terminate known malware processes
+[here](https://privacy.sexy/)|Date And Time Telemetry Purger|Custom generated program that stops date and time telemetry
+[here](https://github.com/Teraskull/PyDebloatX)|PyDebloatX|Program used to uninstall useless apps
+[here](https://github.com/hellzerg/optimizer)|Optimizer|Utility used to restore privacy
+[here]()||
+[here]()||
+[here]()||
+[here]()||
+[here]()||
+[here]()||
+[here]()||
+[here]()||
+[here]()||
