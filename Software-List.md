@@ -32,3 +32,8 @@ Welcome to the Windows-Toolkit Software List!
 [here](https://glarysoft.com/)|Glary Utlilties|All-in-one utility for cleaning and optimizing pc's
 [here](https://github.com/ChrisTitusTech/win10script)|cttdbl|Ultimate Windows 10 Script from a creation from multiple debloat scripts and gists from github
 [here](https://www.aida64.com/)|AIDA64|AIDA64 is a system information, diagnostics and benchmarking solution for Windows PC
+[here](https://www.koshyjohn.com/software/memclean/)|MemoryCleaner|A Free Memory Cleaner created by Koshy John
+[here](https://mh-nexus.de/en/hxd/)|HxD|A Simple hex editor
+[here](https://www.majorgeeks.com/files/details/unlocker_portable.html)|Unlocker Portable|Program designed to unlock and/or delete used or locked files
+[here](https://www.softwareok.com/?seite=Freeware/DesktopOK)|DesktopOK|Used to save and restore desktop icons position
+[here](https://www.winitor.com/download/)|PeStudio|Special program used to analyze files
