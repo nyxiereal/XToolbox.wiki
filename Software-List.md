@@ -37,3 +37,7 @@ Welcome to the Windows-Toolkit Software List!
 [here](https://www.majorgeeks.com/files/details/unlocker_portable.html)|Unlocker Portable|Program designed to unlock and/or delete used or locked files
 [here](https://www.softwareok.com/?seite=Freeware/DesktopOK)|DesktopOK|Used to save and restore desktop icons position
 [here](https://www.winitor.com/download/)|PeStudio|Special program used to analyze files
+[here](https://www.majorgeeks.com/files/details/atf_cleaner.html)|ATF Cleaner|New, freeware, temporary file cleaner for Windows, IE, Firefox and Opera with a simple, easy-to-use interface.
+[here](https://github.com/horsicq/Detect-It-Easy)|Die|Detect It Easy, or abbreviated "DIE" is a program for determining types of files.
+[here](https://dl.malwarewatch.org/software/advanced/LogonBGChanger.zip)|LogonBGChanger|Used to change logon screen background
+[here](https://www.nirsoft.net/utils/file_types_manager.html)|File Types Man|Alternative to the 'File Types' tab in the 'Folder Options' of Windows
